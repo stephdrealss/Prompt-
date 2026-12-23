@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>make your AI sound like a person</title>
+<meta name="claude:search" content="A page with one ready-to-copy prompt that makes AI writing sound like a person, plus 10 bonus prompts, each with a copy button. A sky-blue header holds the main prompt above a grid of prompt cards. Works like a humanizer prompt or prompt cheat sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Outfit:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8f1fa);--sky:light-dark(#4fb3e8,#123a5c);--card:light-dark(#f1f7fc,#11223a);--line:light-dark(#d3e5f2,#1f3654);--mut:light-dark(#3d5470,#a3b8ce);--acc:#ff7a1a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Outfit,Inter,system-ui,sans-serif;font-weight:600;line-height:1.05;margin:0}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--sky)}
+header .wrap{max-width:720px}
+header h1{font-size:clamp(34px,8vw,56px)}
+header h1 mark{display:block;background:none;color:inherit;text-decoration:line-through;text-decoration-color:var(--acc);text-decoration-thickness:.12em;font-size:.55em;margin-bottom:10px}
+header>.wrap>p{font-size:18px;margin:16px 0 22px}
+header article{box-shadow:6px 6px 0 var(--ink)}
+header .p{white-space:pre-wrap}
+header .by{margin-bottom:0}
+</style>
+<header class="band">
+  <div class="wrap">
+    <h1><mark>in today’s fast-paced world,</mark>make your AI sound like a person.</h1>
+    <p>one free prompt. copy it, paste it into any AI, then send your draft. works for posts, emails and captions.</p>
+    <article>
+      <p class="p">you’re my editor. your job is to make my draft sound like me, a real person, not an AI.
+
+first ask me for two things: the draft, and 2 or 3 things i wrote myself so you can learn my voice. if i have no samples, keep it plain and direct.
+
+then find the AI tells:
+- openers that warm up instead of saying the point
+- “it’s not X, it’s Y” setups
+- lists of three by habit
+- hype words like unlock, elevate, seamless, game-changer, delve
+- every sentence the same length
+- neat closing lines that repeat the point
+- vague claims with no example, number or name
+- em dashes
+
+rewrite it. say the point first, use words i’d say out loud, vary the rhythm. keep my meaning and roughly my length. never invent facts, numbers or stories. if a line needs a detail only i know, mark it [add detail].
+
+before you reply, reread your rewrite against the list and fix what slipped through. then show the final version and the 3 biggest changes you made.</p>
+      <button type="button">copy prompt</button>
+    </article>
+    <p class="by">by <a href="https://x.com/stephdreals">@Stephdreals</a></p>
+  </div>
+</header>
+
+<style>
+#msg{margin:10px 0 0;min-height:1.5em;font-size:15px}
+#msg.bad{color:light-dark(#b3261e,#ff8a80)}
+.tip{font-size:15px;margin:0 0 18px;padding:8px 14px;border-radius:999px;background:var(--card);border:1px solid var(--line);width:fit-content}
+.tip-row{max-width:1240px;margin:0 auto}
+</style>
+
+<style>
+main .wrap{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+article h2{font-size:24px}
+.m{margin:0;color:var(--mut);font-size:16px}
+.p{margin:4px 0 0;padding:14px;background:var(--bg);border-radius:10px;border:1px solid var(--line);font-size:16px;flex:1}
+article button{align-self:flex-start;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:var(--acc);color:#1a0d00;font:500 16px Inter,system-ui,sans-serif;cursor:pointer}
+article button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style>
+<main class="band" id="list">
+  <div class="tip-row"><h2>10 bonus prompts</h2><br><p class="tip">tap copy, fill in the [brackets], paste into your AI</p></div>
+  <div class="wrap">
+    <article>
+      <h2>the tough critic</h2>
+      <p class="m">find the holes in your plan before someone else does</p>
+      <p class="p">here's my plan: [paste]. review it like a sharp competitor trying to beat me. find the 3 weakest assumptions, explain how each could fall apart, and give me one early warning sign to watch for each.</p>
+      <button type="button" id="c1">copy prompt</button>
+    </article>
+    <article>
+      <h2>the expert debate</h2>
+      <p class="m">hear different sides before you decide</p>
+      <p class="p">answer [question] as 3 experts who disagree: a [role], a [role] and a [role]. let them debate. then tell me where they agree and what i should actually do.</p>
+      <button type="button" id="c2">copy prompt</button>
+    </article>
+    <article>
+      <h2>the blind spot check</h2>
+      <p class="m">find what you're missing, not what you already know</p>
+      <p class="p">here's what i know about [topic]: [notes]. don't explain the basics. tell me what i'm missing, what i've got wrong, and the one question that would teach me the most.</p>
+      <button type="button" id="c3">copy prompt</button>
+    </article>
+    <article>
+      <h2>the backward plan</h2>
+      <p class="m">turn a big goal into a first step you can take today</p>
+      <p class="p">my goal is [goal]. work backward from it. what has to be true one step before? and the step before that? keep going until you reach something i can do today.</p>
+      <button type="button" id="c4">copy prompt</button>
+    </article>
+    <article>
+      <h2>the interviewer</h2>
+      <p class="m">let AI ask the questions first, then advise you</p>
+      <p class="p">before you help with [task], ask me the 10 questions a top consultant would ask. one at a time. wait for my answer before the next. then give me your recommendation.</p>
+      <button type="button" id="c5">copy prompt</button>
+    </article>
+    <article>
+      <h2>the "what could go wrong" test</h2>
+      <p class="m">imagine it failed, then fix it before it does</p>
+      <p class="p">it's 6 months from now and [project] failed. write the post-mortem. list the 5 most likely causes, from most to least likely, and one cheap fix for each that i can start this week.</p>
+      <button type="button" id="c6">copy prompt</button>
+    </article>
+    <article>
+      <h2>the simple explainer</h2>
+      <p class="m">understand anything, from kid level to expert level</p>
+      <p class="p">explain [concept] 3 ways: to a 12-year-old, to a smart outsider and to an expert. then give me one analogy i'll still remember next month.</p>
+      <button type="button" id="c7">copy prompt</button>
+    </article>
+    <article>
+      <h2>the editor</h2>
+      <p class="m">shorter writing, same voice, and you learn why</p>
+      <p class="p">rewrite this for [audience]: [draft]. cut it by about 30% and keep my voice. then list every change you made and why, so i learn from it instead of just copying it.</p>
+      <button type="button" id="c8">copy prompt</button>
+    </article>
+    <article>
+      <h2>the decision helper</h2>
+      <p class="m">pick between options with numbers, not vibes</p>
+      <p class="p">i'm choosing between [A], [B] and [C]. my priorities, ranked: [list]. weight each priority, score every option 1–10 on each, and show the math. then tell me what would have to change for the lowest scorer to win.</p>
+      <button type="button" id="c9">copy prompt</button>
+    </article>
+    <article>
+      <h2>the shortcut</h2>
+      <p class="m">focus on the few things that bring most of the results</p>
+      <p class="p">i want to get noticeably better at [skill] in 30 days. which 20% of it gets 80% of the results? give me a daily plan, a way to track progress and the mistake most beginners make.</p>
+      <button type="button" id="c10">copy prompt</button>
+    </article>
+  </div>
+</main>
+
+<style>
+footer{background:var(--sky);font-family:Outfit,Inter,system-ui,sans-serif;font-weight:600;font-size:22px}
+</style>
+<footer class="band">
+  <div class="wrap">by <a href="https://x.com/stephdreals">@Stephdreals</a></div>
+</footer>
+
+<script>
+{
+  const reset = b => setTimeout(() => { b.textContent = 'copy prompt'; }, 1800);
+  document.querySelectorAll('article button').forEach(b => {
+    b.addEventListener('click', async () => {
+      const p = b.parentElement.querySelector('.p');
+      try {
+        await navigator.clipboard.writeText(p.textContent.trim());
+        b.textContent = 'copied ✓';
+      } catch (e) {
+        const r = document.createRange();
+        r.selectNodeContents(p);
+        const s = getSelection();
+        s.removeAllRanges();
+        s.addRange(r);
+        b.textContent = 'selected, copy it';
+      }
+      reset(b);
+    });
+  });
+}
+</script>
+</body>
+</html>
